@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c32"><title>Vote de la classe — L'IA jugée</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+</head>
+<body>
+<main class="wrap">
+  <header class="topbar"><div class="mark">IA</div><div><div class="eyebrow">Procès fictif · 2018</div><div class="brand">L’IA JUGÉE</div></div><span class="pill"><i class="dot"></i> VOTE DE LA CLASSE</span></header>
+  <section class="hero">
+    <div class="kicker">À VOUS DE JUGER</div>
+    <h1>Qui doit principalement assumer la responsabilité de l’accident&nbsp;?</h1>
+    <p class="lead">Un seul choix par personne. Le vote est anonyme : aucun nom ni aucune adresse e-mail ne sont demandés.</p>
+    <div id="configWarning" class="config-warning hidden"></div>
+    <div class="separator"></div>
+    <form id="voteForm">
+      <fieldset class="choices" id="choices">
+        <legend class="legend">Choisissez votre réponse</legend>
+        <label class="choice"><input type="radio" name="choice" value="uber"><span class="num">01</span><span class="label">L’entreprise (Uber)</span></label>
+        <label class="choice"><input type="radio" name="choice" value="operator"><span class="num">02</span><span class="label">L’opérateur humain chargé de la surveillance</span></label>
+        <label class="choice"><input type="radio" name="choice" value="engineers"><span class="num">03</span><span class="label">Les concepteurs et ingénieurs du système</span></label>
+        <label class="choice"><input type="radio" name="choice" value="shared"><span class="num">04</span><span class="label">Une responsabilité partagée entre plusieurs acteurs</span></label>
+        <label class="choice"><input type="radio" name="choice" value="ai"><span class="num">05</span><span class="label">L’intelligence artificielle elle-même</span></label>
+      </fieldset>
+      <div class="actions"><button class="btn" id="submitBtn" type="submit">Valider mon vote <span aria-hidden="true">→</span></button></div>
+      <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+    </form>
+    <section class="success hidden" id="successPanel"><h2>✓ Vote enregistré</h2><p>Merci pour votre participation. Les résultats seront affichés à la fin du vote.</p></section>
+    <section class="notice hidden" id="closedPanel"><h2>Le vote est clôturé</h2><p>Merci pour votre participation. Le juge va bientôt présenter les résultats.</p></section>
+    <section class="notice hidden" id="resultsLinkPanel"><h2>Les résultats sont disponibles</h2><p>Vous pouvez consulter les résultats de la classe.</p><div class="actions"><a class="btn secondary" href="results.html">Voir les résultats</a></div></section>
+  </section>
+  <footer class="footer"><span>Vote consultatif · Ne remplace pas le verdict du juge</span><a class="subtle-link" href="admin.html">Espace organisateur</a></footer>
+</main>
+<script src="js/common.js"></script><script src="js/vote.js"></script>
+</body></html>
